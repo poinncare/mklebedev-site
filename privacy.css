@@ -1,0 +1,48 @@
+:root {
+  color: #172a42;
+  background: #f0faff;
+  font: 16px/1.65 system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+h1, h2 {
+  line-height: 1.22;
+}
+
+h1 {
+  margin: .75em 0 .5em;
+  font-size: clamp(1.9rem, 5vw, 3rem);
+}
+
+h2 {
+  margin: 1.75em 0 .5em;
+  font-size: 1.375rem;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: #143ca6;
+  text-underline-offset: .17em;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.edition {
+  color: #45546c;
+}
